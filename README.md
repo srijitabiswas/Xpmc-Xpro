@@ -4,6 +4,16 @@ This repository documents my end-to-end product journey as part of the **XPMC Xp
 
 The experience went far beyond academic learning. It required structured thinking, real-world decision-making, and the ability to collaborate, lead, and deliver under pressure — closely simulating how product teams operate in industry.
 
+## 🔗 Interactive Prototype
+
+Here is the link to our interactive prototype.  
+After going through the explanation and project details below, you can explore the complete product flow here:
+
+👉 [LuxeStay Villas – Figma Prototype](https://www.figma.com/proto/Er6E5rxicPilErJcIElShy/sprint-2--week-4?node-id=312-1430&t=ZEMmqf3thf26ypUK-1&starting-point-node-id=312%3A1430)
+
+> The prototype demonstrates the end-to-end journey, including key research insights, design decisions, and both owner and guest experiences.
+
+
 ## 🔍 Program Overview
 
 - **Duration:** 6 weeks  
